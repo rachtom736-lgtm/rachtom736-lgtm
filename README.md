@@ -34,11 +34,13 @@
 ## 🛠️ Tech Stack
 
 ### Programming Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,sql" />
 </p>
 
 ### AI / Machine Learning
+
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
@@ -48,11 +50,13 @@
 </p>
 
 ### Web Development & Databases
+
 <p>
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,bootstrap,postgres,mysql,mongodb,firebase" />
 </p>
 
 ### Tools & Platforms
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
@@ -63,6 +67,7 @@
 ## 💡 Featured Projects
 
 ### 01. Enterprise Agentic Workflow
+
 **Enterprise Customer Intelligence & Workflow Automation Platform**
 
 - Stateful agent orchestration and workflow automation.
@@ -77,6 +82,7 @@
 ---
 
 ### 02. FinLens AI Analyzer
+
 **RAG-Based Financial Document Analyzer**
 
 - Financial document retrieval and semantic search.
@@ -91,6 +97,7 @@
 ---
 
 ### 03. Customer Risk & Spend Analytics
+
 **Data-Driven Customer Risk Analysis Platform**
 
 - Customer segmentation and risk analysis.
@@ -104,6 +111,7 @@
 ---
 
 ### 04. BullBear AI
+
 **AI-Powered Financial Application**
 
 - Exploring AI-powered financial insights.
@@ -112,19 +120,6 @@
 **Tech:** TypeScript · AI
 
 🔗 [View Repository](https://github.com/rachtom736-lgtm/bullbear-ai)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rachtom736-lgtm&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rachtom736-lgtm&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rachtom736-lgtm&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
